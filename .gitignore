@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist/
+build/
+.eggs/
+.ipynb_checkpoints/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Datasets (DO NOT upload)
+UrbanSound8K/
+datasets/
+data_raw/
+data/
+
+# Training artifacts
+checkpoints/
+results/
+runs/
+logs/
+*.pt
+*.pth
+*.ckpt
+*.log
+
+# Figures
+*.png
+*.pdf
